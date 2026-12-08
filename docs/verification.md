@@ -16,7 +16,7 @@ python -m unittest discover -s tests -v
 
 模型单元测试需要 PyTorch 等依赖。文件内容变化时，哈希检查会报告对应差异。
 
-## 12 月继续训练实验
+## 继续训练实验
 
 ```powershell
 python experiments/continuation_20261207/verify_run.py

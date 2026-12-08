@@ -2,7 +2,7 @@
 
 更新于 2026-12-08。
 
-1. 最新结果与复现：[12 月继续训练实验](../experiments/continuation_20261207/README.md)。
+1. 最新结果与复现：[多尺度 ViT 实验结果](../experiments/continuation_20261207/README.md)。
 2. 网络结构：[模型与代码对应](network_structure.md)。
 3. 原始训练入口：[training_scripts](../training_scripts/)。
 4. 数据去重、基线与消融：[exploratory](../exploratory/)，结果在 [results/clean_split](../results/clean_split/)。

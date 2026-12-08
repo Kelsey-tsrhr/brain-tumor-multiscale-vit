@@ -1,4 +1,4 @@
-# Packaging verification — 7 December 2026
+# Packaging verification
 
 The packaged final checkpoint was loaded again using verify_run.py and evaluated on the original local data after packaging:
 

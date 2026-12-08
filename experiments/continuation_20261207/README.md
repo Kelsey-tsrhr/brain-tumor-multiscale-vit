@@ -1,8 +1,10 @@
-# Multi-scale ViT continuation experiment · 7 December 2026
+# Multi-scale ViT: Results and Reproduction
 
-This archive records a six-epoch continuation experiment by Yuhan Pan. The primary output is the **final fine-scale fusion head**, selected before this continuation run. It achieved **99.20% validation accuracy and 95.19% test accuracy** on the original image-level split. The archive includes the exact executed source, configuration, all epoch records, data fingerprints, metrics, and separate checkpoint assets.
+The **final fine-scale fusion head** achieved **99.20% validation accuracy, 95.19% test accuracy, and 95.09% test macro-F1** on the original image-level split. This research archive by Yuhan Pan includes the executed source, configuration, complete epoch records, data fingerprints, metrics, and model checkpoints. The training procedure and evaluation rules are documented below.
 
 ## Results and selection
+
+The final fusion head was selected as the primary output before the six-epoch continuation run.
 
 | Output of the same selected checkpoint | Validation (1,120 images) | Test (1,600 images) |
 | --- | ---: | ---: |

@@ -50,4 +50,4 @@ L = L_classification + rank_weight * L_rank
 
 ## 训练与结果应看哪里
 
-实际运行参数见各 run 的 `config.json`，数据划分和 checkpoint 选择规则见[实验设置](protocols.md)。12 月继续训练以最终融合头作为主输出，同时记录各头及三头均值的结果；详见[最新实验](../experiments/continuation_20261207/README.md)。
+实际运行参数见各 run 的 `config.json`，数据划分和 checkpoint 选择规则见[实验设置](protocols.md)。继续训练以最终融合头作为主输出，同时记录各头及三头均值的结果；详见[最新实验](../experiments/continuation_20261207/README.md)。
