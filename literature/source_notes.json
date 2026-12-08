@@ -1,0 +1,98 @@
+[
+  {
+    "key": "dosovitskiy2021vit",
+    "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+    "authors": "Alexey Dosovitskiy et al.",
+    "venue_year": "ICLR 2021",
+    "url": "https://arxiv.org/abs/2010.11929",
+    "verified_point": "ViT converts images into patch-token sequences and shows that a pure Transformer can transfer effectively from large-scale pretraining."
+  },
+  {
+    "key": "liu2021swin",
+    "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+    "authors": "Ze Liu et al.",
+    "venue_year": "ICCV 2021",
+    "url": "https://arxiv.org/abs/2103.14030",
+    "verified_point": "Shifted local windows produce hierarchical multiscale representations with linear complexity in image size."
+  },
+  {
+    "key": "wang2022pvtv2",
+    "title": "PVT v2: Improved Baselines with Pyramid Vision Transformer",
+    "authors": "Wenhai Wang et al.",
+    "venue_year": "Computational Visual Media 2022",
+    "doi": "10.1007/s41095-022-0274-8",
+    "url": "https://arxiv.org/abs/2106.13797",
+    "verified_point": "PVTv2 combines linear-complexity attention, overlapping patch embedding, and a convolutional feed-forward network."
+  },
+  {
+    "key": "zhang2023hivit",
+    "title": "HiViT: Hierarchical Vision Transformer Meets Masked Image Modeling",
+    "authors": "Xiaosong Zhang et al.",
+    "venue_year": "ICLR 2023",
+    "url": "https://arxiv.org/abs/2205.14949",
+    "verified_point": "HiViT simplifies hierarchical ViT operations so masked units remain efficient during masked-image pretraining."
+  },
+  {
+    "key": "kaifi2023review",
+    "title": "A Review of Recent Advances in Brain Tumor Diagnosis Based on AI-Based Classification",
+    "authors": "Reham Kaifi",
+    "venue_year": "Diagnostics 2023, 13, 3007",
+    "doi": "10.3390/diagnostics13183007",
+    "url": "https://www.mdpi.com/2075-4418/13/18/3007",
+    "verified_point": "Reviews 53 studies spanning imaging modalities, preprocessing, segmentation, handcrafted ML, CNNs, transfer learning, datasets, and clinical limitations."
+  },
+  {
+    "key": "deepak2019cnn",
+    "title": "Brain tumor classification using deep CNN features via transfer learning",
+    "authors": "S. Deepak and P. M. Ameer",
+    "venue_year": "Computers in Biology and Medicine 2019, 111, 103345",
+    "doi": "10.1016/j.compbiomed.2019.103345",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31279167/",
+    "verified_point": "Uses a pretrained GoogLeNet as a transfer-learning feature extractor for computer-aided brain-tumor classification."
+  },
+  {
+    "key": "swati2019finetuning",
+    "title": "Brain tumor classification for MR images using transfer learning and fine-tuning",
+    "authors": "Z. N. K. Swati et al.",
+    "venue_year": "Computerized Medical Imaging and Graphics 2019, 75, 34-46",
+    "doi": "10.1016/j.compmedimag.2019.05.001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31150950/",
+    "verified_point": "Proposes block-wise fine-tuning of a pretrained CNN to adapt progressively to brain MRI classification."
+  },
+  {
+    "key": "tummala2022ensemble",
+    "title": "Classification of Brain Tumor from Magnetic Resonance Imaging Using Vision Transformers Ensembling",
+    "authors": "Sudhakar Tummala et al.",
+    "venue_year": "Current Oncology 2022, 29(10), 7498-7511",
+    "doi": "10.3390/curroncol29100590",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36290867/",
+    "verified_point": "Fine-tunes and ensembles ViT-B/16, B/32, L/16, and L/32 on 3064 contrast-enhanced T1 MRI slices for three-class classification."
+  },
+  {
+    "key": "krishnan2024rvit",
+    "title": "Enhancing brain tumor detection in MRI with a rotation invariant Vision Transformer",
+    "authors": "Palani Thanaraj Krishnan et al.",
+    "venue_year": "Frontiers in Neuroinformatics 2024, 18, 1414925",
+    "doi": "10.3389/fninf.2024.1414925",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38957549/",
+    "verified_point": "Uses rotated patch embeddings to improve orientation robustness and reports 98.6% accuracy on a Kaggle brain-tumor MRI dataset."
+  },
+  {
+    "key": "reddy2024ftvt",
+    "title": "A fine-tuned vision transformer based enhanced multi-class brain tumor classification using MRI scan imagery",
+    "authors": "C. Kishor Kumar Reddy et al.",
+    "venue_year": "Frontiers in Oncology 2024, 14, 1400341",
+    "doi": "10.3389/fonc.2024.1400341",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39091923/",
+    "verified_point": "Compares fine-tuned ViT variants with ResNet-50, MobileNetV2, and EfficientNet-B0 on 7023 four-class MRI images."
+  },
+  {
+    "key": "sankari2025hmsa",
+    "title": "Hierarchical multi-scale vision transformer model for accurate detection and classification of brain tumors in MRI-based medical imaging",
+    "authors": "C. Sankari, V. Jamuna, and A. R. Kavitha",
+    "venue_year": "Scientific Reports 2025, 15, 38275",
+    "doi": "10.1038/s41598-025-23100-0",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41174141/",
+    "verified_point": "Uses 8x8, 16x16, and 32x32 patch scales with hierarchical multiscale attention on 7023 images and reports 98.7% accuracy."
+  }
+]

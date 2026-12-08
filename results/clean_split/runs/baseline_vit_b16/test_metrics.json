@@ -1,0 +1,90 @@
+{
+  "accuracy": 0.9488910318225651,
+  "macro_precision": 0.9494971054974464,
+  "macro_recall_sensitivity": 0.9493167389911237,
+  "macro_specificity": 0.98298315764091,
+  "macro_f1": 0.9491590742910321,
+  "macro_auc_ovr": 0.993634636080337,
+  "sample_count": 1037,
+  "confusion_matrix": [
+    [
+      244,
+      22,
+      1,
+      1
+    ],
+    [
+      9,
+      238,
+      2,
+      5
+    ],
+    [
+      4,
+      1,
+      245,
+      0
+    ],
+    [
+      0,
+      6,
+      2,
+      257
+    ]
+  ],
+  "per_class": {
+    "glioma": {
+      "precision": 0.9494163424124513,
+      "recall_sensitivity": 0.9104477611940298,
+      "specificity": 0.9830949284785435,
+      "f1": 0.9295238095238095,
+      "auc_ovr": 0.9898588979678978,
+      "support": 268
+    },
+    "meningioma": {
+      "precision": 0.8913857677902621,
+      "recall_sensitivity": 0.937007874015748,
+      "specificity": 0.9629629629629629,
+      "f1": 0.9136276391554703,
+      "auc_ovr": 0.9921310123590873,
+      "support": 254
+    },
+    "notumor": {
+      "precision": 0.98,
+      "recall_sensitivity": 0.98,
+      "specificity": 0.9936467598475223,
+      "f1": 0.98,
+      "auc_ovr": 0.9970114358322745,
+      "support": 250
+    },
+    "pituitary": {
+      "precision": 0.9771863117870723,
+      "recall_sensitivity": 0.969811320754717,
+      "specificity": 0.9922279792746114,
+      "f1": 0.9734848484848485,
+      "auc_ovr": 0.9955371981620883,
+      "support": 265
+    }
+  },
+  "confidence_intervals_95": {
+    "accuracy": [
+      0.9344262295081968,
+      0.9633558341369335
+    ],
+    "macro_f1": [
+      0.9347644454279648,
+      0.9629844407369224
+    ],
+    "macro_auc_ovr": [
+      0.9892348123734539,
+      0.9970408856970648
+    ]
+  },
+  "head_accuracies_coarse_to_fine": [
+    0.9488910318225651
+  ],
+  "best_epoch": 8,
+  "best_validation_macro_f1": 0.9613303200067906,
+  "training_seconds": 649.5480382000096,
+  "peak_gpu_memory_bytes": 1476895744
+}

@@ -1,0 +1,42 @@
+{
+  "experiment": "continuation_low_lr_rank01_final_head",
+  "planned_extra_epochs": 6,
+  "training_seed": 20261207,
+  "split_seed": 42,
+  "batch_size": 32,
+  "backbone_lr": 3e-06,
+  "new_layers_lr": 1e-05,
+  "weight_decay": 0.0005,
+  "rank_weight": 0.1,
+  "rank_margin": 0.05,
+  "decoder_channels": 256,
+  "fusion_dropout": 0.1,
+  "precision_training": "bfloat16 autocast",
+  "precision_evaluation": "float32",
+  "optimizer": "AdamW, reset; not an exact optimizer-state resume",
+  "scheduler": "CosineAnnealingLR T_max=6 eta_min=0",
+  "augmentation": "unchanged original script",
+  "primary_prediction": "full (final multi-scale fusion head)",
+  "checkpoint_selection": "highest validation full-head accuracy; tie: lowest full-head validation CE; includes epoch 0",
+  "test_rule": "selected checkpoint only after 6 planned epochs; report every head; no test-driven retries",
+  "limitation": "Exploratory continuation on previously inspected test data with known cross-split duplicates; not independent confirmation or exact original-method reproduction.",
+  "source_sha256": "6bccc2f80fe06abbff847ed94e5b7e7aceab1298ecb29353395190daa863ba8a",
+  "initial_checkpoint_sha256": "220a1187478373243d5777d5f429c3518df43d4925fd9644ec3c12648003f96d",
+  "runner_sha256": "4b8ceb0d636951b191d3ec923e7b3784b5659b9671bf8adcdff0aa007403f4c7",
+  "torch": "2.6.0+cu124",
+  "torchvision": "0.21.0+cu124",
+  "started_utc": "2026-12-07T14:23:54.142862+00:00",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "classes": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "split_sizes": {
+    "train": 4480,
+    "validation": 1120,
+    "test": 1600
+  },
+  "data_manifest_sha256": "4da233cc466be05f8670ff751f86b0ee88b89adcfaaa072338722f4dd262832c"
+}

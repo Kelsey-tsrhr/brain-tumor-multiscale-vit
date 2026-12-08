@@ -1,0 +1,3 @@
+* -text
+# Preserve the byte-identical source snapshots and historical records.
+# New documentation is UTF-8; no automatic CRLF conversion at checkout.

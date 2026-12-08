@@ -1,0 +1,336 @@
+{
+  "purpose": "Research archive; current source snapshot is not a run-time commit attestation",
+  "files": [
+    {
+      "path": "training_scripts/train_test_brain_cancer.py",
+      "source_label": "Tumour/train_test_brain_cancer.py",
+      "source_sha256": "65e8abbb81a2edd38b70158727a81158a73fa551c3482cc656634e9257f461cb",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "training_scripts/train_test_brain_cancer_multiscale.py",
+      "source_label": "Tumour/train_test_brain_cancer_multiscale.py",
+      "source_sha256": "6bccc2f80fe06abbff847ed94e5b7e7aceab1298ecb29353395190daa863ba8a",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "tools/run_fixed_split.py",
+      "source_label": "local experiment helper/run_fixed_split.py",
+      "source_sha256": "514ffa8fb36f491d15cdf6127be8e78755fe964da1969f70f32fa4864f99c253",
+      "copy_mode": "Neutralized descriptive identifiers and path labels only; source_sha256 preserves the pre-cleanup bytes; numerical results and training logic unchanged",
+      "archived_sha256": "a643b1ce97cb1e3b21956aa608ad07927c8784499c6f30d18189745282c1cb4a"
+    },
+    {
+      "path": "results/original_runs/incomplete_seed43.log",
+      "source_label": "local experiment helper/repeat_runs/seed43.log",
+      "source_sha256": "a73a5728accb947b1e46cfd8152a9dbd410a3809b927889e2ea0fec9b6bb378d",
+      "copy_mode": "Neutralized descriptive identifiers and path labels only; source_sha256 preserves the pre-cleanup bytes; numerical results and training logic unchanged",
+      "archived_sha256": "69831ad227aad783340e27c487472319d6d39d2aa589c5651abc26035ae34905"
+    },
+    {
+      "path": "exploratory/train_experiment.py",
+      "source_label": "course2_project/train_experiment.py",
+      "source_sha256": "012da8fe1701e70df5ca9aa684134017183e9812a02b6b84e5ec7ae9139f411f",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "exploratory/requirements.txt",
+      "source_label": "course2_project/requirements.txt",
+      "source_sha256": "031d30810b271b69a31a7433fa2798e66d680a8759c9499cd213cfd05bdea9ce",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "exploratory/src/brain_tumor/__init__.py",
+      "source_label": "course2_project/src/brain_tumor/__init__.py",
+      "source_sha256": "c1523a9f38a0a373d9c94bed26cba10dbcbd13e047c1ff50eb98437bf7a5cc19",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "exploratory/src/brain_tumor/data.py",
+      "source_label": "course2_project/src/brain_tumor/data.py",
+      "source_sha256": "fa98fb106c4564909c5a821d12778d09dda1263a9dc4ca4ff4a86d567dd7ac73",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "exploratory/src/brain_tumor/engine.py",
+      "source_label": "course2_project/src/brain_tumor/engine.py",
+      "source_sha256": "38af8058c6ce04f8876afabf00473053228bf824ae9f281b71a4f8f68edde760",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "exploratory/src/brain_tumor/metrics.py",
+      "source_label": "course2_project/src/brain_tumor/metrics.py",
+      "source_sha256": "790fafcc8894b4354498e57ad79018be8eb60bbe7981d62f5fd12fbedf9ce805",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "exploratory/src/brain_tumor/models.py",
+      "source_label": "course2_project/src/brain_tumor/models.py",
+      "source_sha256": "81103d33f742736668d227e48e5ce74f3357b4d8daee7a59a6a6ad630cda4708",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "exploratory/scripts/analyze_full_model.py",
+      "source_label": "course2_project/scripts/analyze_full_model.py",
+      "source_sha256": "e44fe68b21438114ccc3b0975c8078117b3b5cfb646936ac154c87a58a8599b1",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "exploratory/scripts/prepare_data.py",
+      "source_label": "course2_project/scripts/prepare_data.py",
+      "source_sha256": "7dddfdb6b334244369956f48201854c9a73cc79fbb992d1eef52be88f9fbf663",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "exploratory/scripts/summarize_experiments.py",
+      "source_label": "course2_project/scripts/summarize_experiments.py",
+      "source_sha256": "c4243aac80f6ee27d2d5c667481912838a6296546291a6e06b94ddad7b245733",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "exploratory/scripts/visualize_dataset.py",
+      "source_label": "course2_project/scripts/visualize_dataset.py",
+      "source_sha256": "05f331e462853890537997d62df62ecb45bce36c7b2a7b803d37675be2484ca6",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/experiment_comparison.csv",
+      "source_label": "course2_project/artifacts/results/experiment_comparison.csv",
+      "source_sha256": "c7995161106da7250e4cb19bfd77c73b9698719ca50dc8eac11de6c1599aa962",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/experiment_comparison.json",
+      "source_label": "course2_project/artifacts/results/experiment_comparison.json",
+      "source_sha256": "76372cfd4c3f3b1305adb7f15987e200b235251448c30265eb26ef10e154b0df",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/experiment_comparison.png",
+      "source_label": "course2_project/artifacts/results/experiment_comparison.png",
+      "source_sha256": "c2300418d378ca03e7d147e649145db5874bdca02446b86740793b9f75ee5b96",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/dataset_report.json",
+      "source_label": "course2_project/data/brain_tumor_clean/dataset_report.json",
+      "source_sha256": "b33cb4a34d177c78e5fc8ec9990710f9ca9a1425e2d542f030e97fec0f3050b7",
+      "archived_sha256": "43503de5cf620aa5d1bed0d279288cb5cc153cf9e855a82085a845f62e0a0c4b",
+      "copy_mode": "path-redacted JSON",
+      "changed_fields": [
+        "source_zip"
+      ]
+    },
+    {
+      "path": "results/clean_split/runs/baseline_resnet18/config.json",
+      "source_label": "course2_project/runs/baseline_resnet18/config.json",
+      "source_sha256": "7082e6e340a4ff126f22be83b323f5358a0117804b7ea084f8be7944365c4ad7",
+      "archived_sha256": "9a804177ec7069fce542039419dcab1f95a8b481d4a257586df67dead25a12f5",
+      "copy_mode": "path-redacted JSON",
+      "changed_fields": [
+        "data_dir",
+        "run_dir",
+        "run_root"
+      ]
+    },
+    {
+      "path": "results/clean_split/runs/baseline_resnet18/environment.json",
+      "source_label": "course2_project/runs/baseline_resnet18/environment.json",
+      "source_sha256": "b47dc31300113a1337e5e5726df429137ac4b99d844fead8996bed62ba8bdfbf",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/baseline_resnet18/test_metrics.json",
+      "source_label": "course2_project/runs/baseline_resnet18/test_metrics.json",
+      "source_sha256": "f289c0dab0277120012ef1c02c38f9d8b80d17345c879a232db4b80c5ee67d35",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/baseline_resnet18/history.csv",
+      "source_label": "course2_project/runs/baseline_resnet18/history.csv",
+      "source_sha256": "6a29fd18a0731c4b4e84cccfaccc22de4226f1f04e04b7d275ceb2a464161e9b",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/baseline_resnet18/confusion_matrix.png",
+      "source_label": "course2_project/runs/baseline_resnet18/confusion_matrix.png",
+      "source_sha256": "00a32c242cbe5dd43e181df3617a667ee9ae903def750b2c2c68e49af88ac32b",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/baseline_resnet18/training_curves.png",
+      "source_label": "course2_project/runs/baseline_resnet18/training_curves.png",
+      "source_sha256": "e2a4960d3ce84f56cf275e554ec774812a9f2d667a0d7ac65d26886f7c18dcab",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/baseline_vit_b16/config.json",
+      "source_label": "course2_project/runs/baseline_vit_b16/config.json",
+      "source_sha256": "8187a20d2445f099de95bfdc7727cc90d832df5e04fa26e877cca488124a9c62",
+      "archived_sha256": "467bcf5c558ed18b806a2c99bf09fbc407a102101323242ad08730e02f046825",
+      "copy_mode": "path-redacted JSON",
+      "changed_fields": [
+        "data_dir",
+        "run_dir",
+        "run_root"
+      ]
+    },
+    {
+      "path": "results/clean_split/runs/baseline_vit_b16/environment.json",
+      "source_label": "course2_project/runs/baseline_vit_b16/environment.json",
+      "source_sha256": "b47dc31300113a1337e5e5726df429137ac4b99d844fead8996bed62ba8bdfbf",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/baseline_vit_b16/test_metrics.json",
+      "source_label": "course2_project/runs/baseline_vit_b16/test_metrics.json",
+      "source_sha256": "53f5250c242d4e5a97ccdd13624203ae79b734845b3194c159a2e9bf98835ba9",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/baseline_vit_b16/history.csv",
+      "source_label": "course2_project/runs/baseline_vit_b16/history.csv",
+      "source_sha256": "2e1ce77e560c8ddab77d7189eb60cf5ee6c23c251db2fe6d8f9aa7c22d2ffb84",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/baseline_vit_b16/confusion_matrix.png",
+      "source_label": "course2_project/runs/baseline_vit_b16/confusion_matrix.png",
+      "source_sha256": "21163d69985a4f0bca9aa48762815c63ad68aaf40f13d04e84e5ed01382ed150",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/baseline_vit_b16/training_curves.png",
+      "source_label": "course2_project/runs/baseline_vit_b16/training_curves.png",
+      "source_sha256": "8c44df84247e0469daca090af4b78b97d4e71f78852731609746956b410c7346",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/ablation_no_fusion/config.json",
+      "source_label": "course2_project/runs/ablation_no_fusion/config.json",
+      "source_sha256": "4273a642e22a608578c29729548003413eb76ff3f4634d1b7fbdcc60f6694e8c",
+      "archived_sha256": "4c0e6b1db67db7b2aeb605932bf3dd672158cf9ec67aa3ab17a7714a2243977c",
+      "copy_mode": "path-redacted JSON",
+      "changed_fields": [
+        "data_dir",
+        "run_dir",
+        "run_root"
+      ]
+    },
+    {
+      "path": "results/clean_split/runs/ablation_no_fusion/environment.json",
+      "source_label": "course2_project/runs/ablation_no_fusion/environment.json",
+      "source_sha256": "b47dc31300113a1337e5e5726df429137ac4b99d844fead8996bed62ba8bdfbf",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/ablation_no_fusion/test_metrics.json",
+      "source_label": "course2_project/runs/ablation_no_fusion/test_metrics.json",
+      "source_sha256": "bc149e7dff2cb52da95efd72d81dd78e0e424301ad05c2577c30d6db17df697e",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/ablation_no_fusion/history.csv",
+      "source_label": "course2_project/runs/ablation_no_fusion/history.csv",
+      "source_sha256": "fa594500cfa5d73ad7553cdb699beaaf2df1a03961ed72dfdc118e6183734d94",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/ablation_no_fusion/confusion_matrix.png",
+      "source_label": "course2_project/runs/ablation_no_fusion/confusion_matrix.png",
+      "source_sha256": "dc391ccf7c5302c2a61bb887979e89e9fa50685cb9d66709c0fdd0ef68a9b5bf",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/ablation_no_fusion/training_curves.png",
+      "source_label": "course2_project/runs/ablation_no_fusion/training_curves.png",
+      "source_sha256": "48043de89f351c987e6e937715f97ced9a39d98ea80e786dbc740d24a2f70c54",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/ablation_no_rank/config.json",
+      "source_label": "course2_project/runs/ablation_no_rank/config.json",
+      "source_sha256": "2add6ef4eb6929ee9965b34b14a7e3572d7faa0d4b2676df67ce4a80502e993d",
+      "archived_sha256": "d706291a0b462f30242015020b1139de3858134b1faaf4010e1c7ad3747b9eb9",
+      "copy_mode": "path-redacted JSON",
+      "changed_fields": [
+        "data_dir",
+        "run_dir",
+        "run_root"
+      ]
+    },
+    {
+      "path": "results/clean_split/runs/ablation_no_rank/environment.json",
+      "source_label": "course2_project/runs/ablation_no_rank/environment.json",
+      "source_sha256": "b47dc31300113a1337e5e5726df429137ac4b99d844fead8996bed62ba8bdfbf",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/ablation_no_rank/test_metrics.json",
+      "source_label": "course2_project/runs/ablation_no_rank/test_metrics.json",
+      "source_sha256": "9e93f95e837523c4d7487e17456555d4519bf13ee7c0d0f400600dea7c8c648f",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/ablation_no_rank/history.csv",
+      "source_label": "course2_project/runs/ablation_no_rank/history.csv",
+      "source_sha256": "456264ac3d82ae2cbfaecc541e7bdeb722b3929838c93d0d31c5c42335a5b571",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/ablation_no_rank/confusion_matrix.png",
+      "source_label": "course2_project/runs/ablation_no_rank/confusion_matrix.png",
+      "source_sha256": "8f46d2f8af1962ea9cb65765dd6b8ae2feb5618ead24f5c830a800131caae795",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/ablation_no_rank/training_curves.png",
+      "source_label": "course2_project/runs/ablation_no_rank/training_curves.png",
+      "source_sha256": "e1cdc03cac305ae225acf3049dc8561b296f7b197b5aef1ad2dd34c415c244de",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/proposed_multiscale_vit/config.json",
+      "source_label": "course2_project/runs/proposed_multiscale_vit/config.json",
+      "source_sha256": "6f592b545f35db58841ceb7b9b239dee1478cb4a23ca41482676f496661fcfd3",
+      "archived_sha256": "a2a4c69b7e53c0983c171e166397748ade0e6ef29fa6ea42ed9127b46e290cad",
+      "copy_mode": "path-redacted JSON",
+      "changed_fields": [
+        "data_dir",
+        "run_dir",
+        "run_root"
+      ]
+    },
+    {
+      "path": "results/clean_split/runs/proposed_multiscale_vit/environment.json",
+      "source_label": "course2_project/runs/proposed_multiscale_vit/environment.json",
+      "source_sha256": "b47dc31300113a1337e5e5726df429137ac4b99d844fead8996bed62ba8bdfbf",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/proposed_multiscale_vit/test_metrics.json",
+      "source_label": "course2_project/runs/proposed_multiscale_vit/test_metrics.json",
+      "source_sha256": "1f33ed2974cd5f82a9e6aa4bbe2353eb7861a60b9eff8b4c6cc6fe58e23c1b0e",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/proposed_multiscale_vit/history.csv",
+      "source_label": "course2_project/runs/proposed_multiscale_vit/history.csv",
+      "source_sha256": "9812934d30e607a3e55ca2bcf4f9c154bdf4c9154d53fd25b7a63afea042bd57",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/proposed_multiscale_vit/confusion_matrix.png",
+      "source_label": "course2_project/runs/proposed_multiscale_vit/confusion_matrix.png",
+      "source_sha256": "09b3dc4667b052cbf3b03774e79ab1ba5f96eb4c9479834007e9d44d721362e7",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/runs/proposed_multiscale_vit/training_curves.png",
+      "source_label": "course2_project/runs/proposed_multiscale_vit/training_curves.png",
+      "source_sha256": "8b7a2092f8422bb3254a70fbccac8d2337a0f5a4b887d7840d0bd55739ceae06",
+      "copy_mode": "byte-identical"
+    }
+  ],
+  "naming_note": "Source labels are neutral archive identifiers. Original identifiers remain in a local-only backup; names do not establish authorship."
+}

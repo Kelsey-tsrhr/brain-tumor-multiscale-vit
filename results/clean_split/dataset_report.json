@@ -1,0 +1,63 @@
+{
+  "source_zip": "<local-dataset-archive>",
+  "seed": 42,
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15000000000000005
+  },
+  "source_image_count": 7200,
+  "unique_pixel_image_count": 6878,
+  "removed_duplicate_copy_count": 322,
+  "duplicate_group_count": 277,
+  "cross_original_split_duplicate_group_count": 111,
+  "corrupt_image_count": 0,
+  "original_split_counts": {
+    "testing": 1600,
+    "training": 5600
+  },
+  "original_class_counts": {
+    "glioma": 1800,
+    "meningioma": 1800,
+    "notumor": 1800,
+    "pituitary": 1800
+  },
+  "prepared_split_counts": {
+    "train": 4812,
+    "val": 1029,
+    "test": 1037
+  },
+  "prepared_class_split_counts": {
+    "glioma": {
+      "train": 1245,
+      "val": 266,
+      "test": 268
+    },
+    "meningioma": {
+      "train": 1178,
+      "val": 252,
+      "test": 254
+    },
+    "notumor": {
+      "train": 1159,
+      "val": 248,
+      "test": 250
+    },
+    "pituitary": {
+      "train": 1230,
+      "val": 263,
+      "test": 265
+    }
+  },
+  "pixel_hash_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "classes": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ]
+}

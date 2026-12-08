@@ -1,0 +1,90 @@
+{
+  "accuracy": 0.973963355834137,
+  "macro_precision": 0.9739713996395458,
+  "macro_recall_sensitivity": 0.9742400809797396,
+  "macro_specificity": 0.9913512441476244,
+  "macro_f1": 0.9739924821977396,
+  "macro_auc_ovr": 0.9970156893917506,
+  "sample_count": 1037,
+  "confusion_matrix": [
+    [
+      256,
+      9,
+      3,
+      0
+    ],
+    [
+      3,
+      248,
+      2,
+      1
+    ],
+    [
+      1,
+      2,
+      247,
+      0
+    ],
+    [
+      2,
+      2,
+      2,
+      259
+    ]
+  ],
+  "per_class": {
+    "glioma": {
+      "precision": 0.9770992366412213,
+      "recall_sensitivity": 0.9552238805970149,
+      "specificity": 0.9921976592977894,
+      "f1": 0.9660377358490566,
+      "auc_ovr": 0.993221473904858,
+      "support": 268
+    },
+    "meningioma": {
+      "precision": 0.9501915708812261,
+      "recall_sensitivity": 0.9763779527559056,
+      "specificity": 0.9833971902937421,
+      "f1": 0.9631067961165048,
+      "auc_ovr": 0.996238975875142,
+      "support": 254
+    },
+    "notumor": {
+      "precision": 0.9724409448818898,
+      "recall_sensitivity": 0.988,
+      "specificity": 0.9911054637865311,
+      "f1": 0.9801587301587301,
+      "auc_ovr": 0.9994968233799237,
+      "support": 250
+    },
+    "pituitary": {
+      "precision": 0.9961538461538462,
+      "recall_sensitivity": 0.9773584905660377,
+      "specificity": 0.9987046632124352,
+      "f1": 0.9866666666666667,
+      "auc_ovr": 0.9991054844070779,
+      "support": 265
+    }
+  },
+  "confidence_intervals_95": {
+    "accuracy": [
+      0.9638138862102218,
+      0.9836065573770492
+    ],
+    "macro_f1": [
+      0.9637411794354199,
+      0.9838195577892886
+    ],
+    "macro_auc_ovr": [
+      0.9941080239719202,
+      0.9991361654538375
+    ]
+  },
+  "head_accuracies_coarse_to_fine": [
+    0.973963355834137
+  ],
+  "best_epoch": 9,
+  "best_validation_macro_f1": 0.9912677586887572,
+  "training_seconds": 404.3070687999716,
+  "peak_gpu_memory_bytes": 996304384
+}

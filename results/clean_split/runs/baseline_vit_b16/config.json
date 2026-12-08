@@ -1,0 +1,45 @@
+{
+  "data_dir": "data/brain_tumor_clean",
+  "architecture": "vit_b_16",
+  "variant": "baseline",
+  "epochs": 8,
+  "batch_size": 64,
+  "accumulation_steps": 1,
+  "learning_rate": 5e-05,
+  "weight_decay": 0.0001,
+  "image_size": 224,
+  "num_workers": 4,
+  "seed": 42,
+  "label_smoothing": 0.1,
+  "max_grad_norm": 1.0,
+  "early_stopping_patience": 3,
+  "rank_weight": 0.5,
+  "rank_margin": 0.05,
+  "decoder_channels": 128,
+  "fusion_dropout": 0.1,
+  "trainable_blocks": 2,
+  "gradient_checkpointing": true,
+  "scratch": false,
+  "limit_per_class": null,
+  "bootstrap_samples": 500,
+  "run_root": "runs",
+  "run_name": "baseline_vit_b16",
+  "overwrite": true,
+  "run_dir": "runs/baseline_vit_b16",
+  "device": "cuda",
+  "class_names": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "split_sizes": {
+    "train": 4812,
+    "val": 1029,
+    "test": 1037
+  },
+  "parameters": {
+    "total": 85801732,
+    "trainable": 14180356
+  }
+}

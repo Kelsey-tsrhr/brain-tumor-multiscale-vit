@@ -1,0 +1,92 @@
+{
+  "accuracy": 0.9315332690453231,
+  "macro_precision": 0.9326549839670759,
+  "macro_recall_sensitivity": 0.9322670424434062,
+  "macro_specificity": 0.9772428413702174,
+  "macro_f1": 0.9318356161476147,
+  "macro_auc_ovr": 0.9902492740098804,
+  "sample_count": 1037,
+  "confusion_matrix": [
+    [
+      238,
+      26,
+      4,
+      0
+    ],
+    [
+      10,
+      232,
+      5,
+      7
+    ],
+    [
+      1,
+      2,
+      247,
+      0
+    ],
+    [
+      2,
+      11,
+      3,
+      249
+    ]
+  ],
+  "per_class": {
+    "glioma": {
+      "precision": 0.9482071713147411,
+      "recall_sensitivity": 0.8880597014925373,
+      "specificity": 0.9830949284785435,
+      "f1": 0.9171483622350675,
+      "auc_ovr": 0.985205636317761,
+      "support": 268
+    },
+    "meningioma": {
+      "precision": 0.8560885608856088,
+      "recall_sensitivity": 0.9133858267716536,
+      "specificity": 0.9501915708812261,
+      "f1": 0.8838095238095238,
+      "auc_ovr": 0.9816775776591145,
+      "support": 254
+    },
+    "notumor": {
+      "precision": 0.9536679536679536,
+      "recall_sensitivity": 0.988,
+      "specificity": 0.9847522236340533,
+      "f1": 0.9705304518664047,
+      "auc_ovr": 0.9975501905972046,
+      "support": 250
+    },
+    "pituitary": {
+      "precision": 0.97265625,
+      "recall_sensitivity": 0.939622641509434,
+      "specificity": 0.9909326424870466,
+      "f1": 0.9558541266794626,
+      "auc_ovr": 0.9965636914654413,
+      "support": 265
+    }
+  },
+  "confidence_intervals_95": {
+    "accuracy": [
+      0.9151398264223722,
+      0.9465043394406942
+    ],
+    "macro_f1": [
+      0.9152913616576689,
+      0.9463271493650935
+    ],
+    "macro_auc_ovr": [
+      0.9860952201341784,
+      0.9933989653236203
+    ]
+  },
+  "head_accuracies_coarse_to_fine": [
+    0.8052073288331726,
+    0.9151398264223722,
+    0.9421407907425265
+  ],
+  "best_epoch": 6,
+  "best_validation_macro_f1": 0.9429559226327521,
+  "training_seconds": 278.7651191999903,
+  "peak_gpu_memory_bytes": 1207656960
+}

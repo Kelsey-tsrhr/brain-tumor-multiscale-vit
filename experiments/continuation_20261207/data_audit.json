@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "train": 4480,
+    "validation": 1120,
+    "test": 1600
+  },
+  "class_counts": {
+    "train": {
+      "0": 1120,
+      "1": 1120,
+      "2": 1120,
+      "3": 1120
+    },
+    "validation": {
+      "0": 280,
+      "1": 280,
+      "2": 280,
+      "3": 280
+    },
+    "test": {
+      "0": 400,
+      "1": 400,
+      "2": 400,
+      "3": 400
+    }
+  },
+  "unique_pixel_images": 6878,
+  "duplicate_copies": 322,
+  "cross_split_pixel_groups": 166,
+  "train_validation_overlap": {
+    "pixel_groups": 57,
+    "images_in_second_split": 60
+  },
+  "train_test_overlap": {
+    "pixel_groups": 86,
+    "images_in_second_split": 88
+  },
+  "validation_test_overlap": {
+    "pixel_groups": 27,
+    "images_in_second_split": 29
+  },
+  "manifest_sha256": "4da233cc466be05f8670ff751f86b0ee88b89adcfaaa072338722f4dd262832c",
+  "limitation": "Exact RGB pixel check only; does not establish patient independence or exclude near duplicates."
+}

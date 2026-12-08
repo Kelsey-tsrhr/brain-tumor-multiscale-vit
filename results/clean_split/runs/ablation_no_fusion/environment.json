@@ -1,0 +1,9 @@
+{
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch": "2.6.0+cu124",
+  "torchvision": "0.21.0+cu124",
+  "cuda_available": true,
+  "cuda_runtime": "12.4",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

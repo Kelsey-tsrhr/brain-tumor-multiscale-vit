@@ -1,0 +1,24 @@
+Fixed validation split seed: 42; training seed is recorded by the original script arguments.
+Using device: cuda
+Classes (4): ['glioma', 'meningioma', 'notumor', 'pituitary']
+Split sizes - train: 4480, val: 1120, test: 1600
+Epoch [1/20] train_loss: 1.3633, train_cls: 1.3253, train_rank: 0.0761, train_acc: 0.8815, val_loss: 0.1247, val_acc_ens: 0.9527
+Saved best model to repeat_runs\seed43.pth (val_acc_ens=0.9527)
+Epoch [2/20] train_loss: 0.6081, train_cls: 0.5695, train_rank: 0.0773, train_acc: 0.9665, val_loss: 0.0794, val_acc_ens: 0.9741
+Saved best model to repeat_runs\seed43.pth (val_acc_ens=0.9741)
+Epoch [3/20] train_loss: 0.4250, train_cls: 0.3833, train_rank: 0.0834, train_acc: 0.9812, val_loss: 0.0688, val_acc_ens: 0.9786
+Saved best model to repeat_runs\seed43.pth (val_acc_ens=0.9786)
+Epoch [4/20] train_loss: 0.3392, train_cls: 0.2972, train_rank: 0.0840, train_acc: 0.9857, val_loss: 0.1153, val_acc_ens: 0.9616
+Epoch [5/20] train_loss: 0.2676, train_cls: 0.2240, train_rank: 0.0871, train_acc: 0.9906, val_loss: 0.0442, val_acc_ens: 0.9848
+Saved best model to repeat_runs\seed43.pth (val_acc_ens=0.9848)
+Epoch [6/20] train_loss: 0.2111, train_cls: 0.1681, train_rank: 0.0859, train_acc: 0.9931, val_loss: 0.0444, val_acc_ens: 0.9848
+Epoch [7/20] train_loss: 0.1952, train_cls: 0.1513, train_rank: 0.0878, train_acc: 0.9933, val_loss: 0.0415, val_acc_ens: 0.9875
+Saved best model to repeat_runs\seed43.pth (val_acc_ens=0.9875)
+Epoch [8/20] train_loss: 0.1694, train_cls: 0.1250, train_rank: 0.0889, train_acc: 0.9962, val_loss: 0.0485, val_acc_ens: 0.9839
+Epoch [9/20] train_loss: 0.1337, train_cls: 0.0889, train_rank: 0.0895, train_acc: 0.9971, val_loss: 0.0463, val_acc_ens: 0.9857
+Epoch [10/20] train_loss: 0.1238, train_cls: 0.0780, train_rank: 0.0916, train_acc: 0.9969, val_loss: 0.0444, val_acc_ens: 0.9866
+Epoch [11/20] train_loss: 0.1011, train_cls: 0.0541, train_rank: 0.0940, train_acc: 0.9978, val_loss: 0.0585, val_acc_ens: 0.9804
+Epoch [12/20] train_loss: 0.0955, train_cls: 0.0486, train_rank: 0.0937, train_acc: 0.9982, val_loss: 0.0443, val_acc_ens: 0.9839
+Epoch [13/20] train_loss: 0.0987, train_cls: 0.0514, train_rank: 0.0946, train_acc: 0.9971, val_loss: 0.0607, val_acc_ens: 0.9812
+Epoch [14/20] train_loss: 0.0820, train_cls: 0.0345, train_rank: 0.0950, train_acc: 0.9982, val_loss: 0.0545, val_acc_ens: 0.9830
+Epoch [15/20] train_loss: 0.0728, train_cls: 0.0246, train_rank: 0.0964, train_acc: 0.9984, val_loss: 0.0435, val_acc_ens: 0.9830

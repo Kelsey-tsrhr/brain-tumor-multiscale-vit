@@ -1,0 +1,12 @@
+{
+  "python": "3.13.5",
+  "torch": "2.6.0+cu124",
+  "torchvision": "0.21.0+cu124",
+  "numpy": "2.4.4",
+  "pillow": "11.3.0",
+  "os": "Windows",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cuda_build": "12.4",
+  "cudnn": 90100,
+  "cpu_threads": 4
+}

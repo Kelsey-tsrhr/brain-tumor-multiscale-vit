@@ -1,0 +1,48 @@
+{
+  "archive_date": "2026-12-01",
+  "purpose": "Supplement to the private project archive; not new experiments or the final accepted manuscript",
+  "files": [
+    {
+      "path": "notebooks/mnist/mnist_vit_torchvision.ipynb",
+      "source_label": "VIT/mnist_vit_torchvision.ipynb",
+      "source_sha256": "57a8bb7845688a73375a110a5b5dc43b2ea1d58f345ef286b8f4f783c32fb32b",
+      "archived_sha256": "6574142b867ffd634340266574451f24c9801bc7e9c944827e9e4b570b0da49d",
+      "copy_mode": "notebook outputs, execution counts and metadata cleared; cell sources unchanged"
+    },
+    {
+      "path": "notebooks/mnist/mnist_vit_torchvision_simple.ipynb",
+      "source_label": "VIT/mnist_vit_torchvision_simple.ipynb",
+      "source_sha256": "a54cc5f016b043406ef1f3616f0493477b76688fcdc1c83e67da5e3ac5835007",
+      "archived_sha256": "a3b0e159ad84aaf434f4ee8d1faf6fe885a1251f2be20b532ab3672cda803df3",
+      "copy_mode": "notebook outputs, execution counts and metadata cleared; cell sources unchanged"
+    },
+    {
+      "path": "literature/source_notes.json",
+      "source_label": "course2_project/literature/source_notes.json",
+      "source_sha256": "0b74245d9df2b1394ad8e0e0cc539899bf73b6db15ea61e0410185dfd72ee140",
+      "archived_sha256": "0b74245d9df2b1394ad8e0e0cc539899bf73b6db15ea61e0410185dfd72ee140",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/analysis/progressive_heads.png",
+      "source_label": "course2_project/artifacts/analysis/progressive_heads.png",
+      "source_sha256": "3c20d812bb7a3c26333a9f0106e254ee951b7cf8d8ad94285f3e591e15266498",
+      "archived_sha256": "3c20d812bb7a3c26333a9f0106e254ee951b7cf8d8ad94285f3e591e15266498",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/analysis/tsne_features.png",
+      "source_label": "course2_project/artifacts/analysis/tsne_features.png",
+      "source_sha256": "6334b6c0fac40f1af702f6b29e4ee8d996a3b91ce9a20e3537ad372c4faaf529",
+      "archived_sha256": "6334b6c0fac40f1af702f6b29e4ee8d996a3b91ce9a20e3537ad372c4faaf529",
+      "copy_mode": "byte-identical"
+    },
+    {
+      "path": "results/clean_split/analysis/class_distribution.png",
+      "source_label": "course2_project/artifacts/dataset/class_distribution.png",
+      "source_sha256": "15e84a11bd3b1618b03dbf518056e5c799d41caec7d32be0050042266279870f",
+      "archived_sha256": "15e84a11bd3b1618b03dbf518056e5c799d41caec7d32be0050042266279870f",
+      "copy_mode": "byte-identical"
+    }
+  ]
+}

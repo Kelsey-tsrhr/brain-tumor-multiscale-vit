@@ -1,0 +1,31 @@
+{
+  "release_tag": "continuation-20261207",
+  "assets": {
+    "best_model.pth": {
+      "sha256": "c0b5802ecd6350fa25569f8a6d6159528b0c7c6af0594857c1611be460a9390f",
+      "bytes": 364999166
+    },
+    "initial_model.pth": {
+      "sha256": "2c636a49c862942699f5f9b9efd9425fa252004eed1fecbb6b5e45ed2df07d18",
+      "bytes": 364993290
+    }
+  },
+  "initial_original_sha256": "220a1187478373243d5777d5f429c3518df43d4925fd9644ec3c12648003f96d",
+  "initial_export_note": "Only state_dict and class_names exported. All tensors verified exactly equal; machine-local training paths removed. File hash changes, model weights do not.",
+  "final_export_note": "Byte-identical to the selected checkpoint.",
+  "initial_checkpoint_args": {
+    "epochs": 20,
+    "batch_size": 32,
+    "lr": 5e-05,
+    "weight_decay": 0.0005,
+    "img_size": 224,
+    "num_workers": 4,
+    "val_ratio": 0.2,
+    "seed": 42,
+    "rank_weight": 0.5,
+    "rank_margin": 0.05,
+    "decoder_channels": 256,
+    "fusion_dropout": 0.1,
+    "scratch": false
+  }
+}
