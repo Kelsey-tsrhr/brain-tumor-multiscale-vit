@@ -1,17 +1,15 @@
-# 项目导航
+# Project Guide
 
-更新于 2026-12-08。
+1. Latest results and reproduction: [Multi-scale ViT results](../experiments/continuation_20261207/README.md).
+2. Network architecture: [Models and code](network_structure.md).
+3. Original training entry points: [training_scripts](../training_scripts/).
+4. Data deduplication, baselines, and ablations: [exploratory](../exploratory/), with results in [results/clean_split](../results/clean_split/).
+5. Experimental settings: [protocols.md](protocols.md); verification commands: [verification.md](verification.md).
+6. Learning notebooks: [ViT + MNIST](../notebooks/mnist/); literature resources: [literature](../literature/).
+7. Project and sources: [ATTRIBUTION.md](../ATTRIBUTION.md).
 
-1. 最新结果与复现：[多尺度 ViT 实验结果](../experiments/continuation_20261207/README.md)。
-2. 网络结构：[模型与代码对应](network_structure.md)。
-3. 原始训练入口：[training_scripts](../training_scripts/)。
-4. 数据去重、基线与消融：[exploratory](../exploratory/)，结果在 [results/clean_split](../results/clean_split/)。
-5. 实验设置：[protocols.md](protocols.md)；检查命令：[verification.md](verification.md)。
-6. 学习笔记：[ViT + MNIST](../notebooks/mnist/)；文献资料：[literature](../literature/)。
-7. 项目与来源：[ATTRIBUTION.md](../ATTRIBUTION.md)。
+## Files and Models
 
-## 文件与模型
+The Git repository contains code, documentation, experiment configurations, logs, metrics, and verification manifests. Initial and final checkpoints are available in the [continuation-20261207 Release](https://github.com/Kelsey-tsrhr/brain-tumor-multiscale-vit/releases/tag/continuation-20261207). Obtain MRI images separately as described in the data instructions.
 
-Git 仓库保存代码、说明、实验配置、日志、指标和校验清单。初始权重与最终权重存放在 [continuation-20261207 Release](https://github.com/Kelsey-tsrhr/brain-tumor-multiscale-vit/releases/tag/continuation-20261207)。MRI 图片按数据说明自行准备。
-
-历史文件的 55 条校验记录见根目录的两份 provenance 清单；最新实验有独立的数据清单、代码哈希和模型哈希。
+The two provenance manifests in the repository root contain 55 verification records for historical files. The latest experiment has its own data manifest, code hashes, and checkpoint hashes.

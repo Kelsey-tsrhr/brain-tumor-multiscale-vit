@@ -1,37 +1,37 @@
-# 实验设置与结果对应
+# Experimental Protocols and Results
 
-## 1. 原始训练脚本
+## 1. Original Training Scripts
 
-两个脚本读取 Training 和 Testing，从 Training 中按类别划分验证集。多尺度模型使用三个分辨率、共享 ViT、256 通道投影、转置卷积与 BatchNorm 融合、三个分类头的 logits 均值、交叉熵求和及排序损失。
+Both scripts read Training and Testing directories and create a stratified validation split from Training. The multi-scale model uses three input resolutions, a shared ViT, 256-channel projections, transposed-convolution and BatchNorm fusion, mean logits across three classification heads, summed cross-entropy, and ranking loss.
 
-- baseline 与多尺度脚本分别使用各自的初始化、学习率、weight decay 和数据增强默认值。
-- baseline 固定 GPU 1、随机初始化；多尺度脚本固定 GPU 0，默认使用 ImageNet 预训练。修改 baseline 的初始化方式需要调整其参数入口。
-- 多尺度模型的全部参数进入优化器，特征提取路径绕过原 ViT 分类层。
-- 融合与排序损失消融使用扩展框架的变体入口。
-- 外部参考值：验证准确率 98.84%、测试准确率 95.00%。
+- The baseline and multi-scale scripts use their respective default initialization, learning rates, weight decay, and data augmentation.
+- The baseline selects GPU 1 and random initialization; the multi-scale script selects GPU 0 and ImageNet pretraining by default. Changing the baseline initialization requires adjusting its argument handling.
+- All multi-scale model parameters are passed to the optimizer; feature extraction bypasses the original ViT classifier.
+- Fusion and ranking-loss ablations use the variant entry points in the extended framework.
+- External reference results: 98.84% validation accuracy and 95.00% test accuracy.
 
-## 2. 像素去重后的基线与消融
+## 2. Pixel-Deduplicated Baselines and Ablations
 
-扩展框架按解码后的 RGB 像素全局去重，再按类别划分约 70%/15%/15% 的训练、验证和测试集：4,812 / 1,029 / 1,037 张。
+The extended framework globally deduplicates images by decoded RGB pixels, then creates a stratified training/validation/test split of approximately 70%/15%/15%: 4,812 / 1,029 / 1,037 images.
 
-ResNet-18 最多训练 10 轮，ViT-B/16 最多 8 轮，多尺度变体最多 6 轮；早停 patience=3，seed=42。各次运行的具体参数、最佳轮次及指标见 config.json、history.csv 和 test_metrics.json。
+ResNet-18 trains for up to 10 epochs, ViT-B/16 for up to 8, and multi-scale variants for up to 6, with early-stopping patience=3 and seed=42. Per-run settings, best epochs, and metrics are recorded in config.json, history.csv, and test_metrics.json.
 
-模型按验证集 macro-F1 选择。评估包括准确率、macro-F1、OVR AUC、混淆矩阵及逐图 bootstrap 区间。此组结果中 ResNet-18 的测试准确率最高，为 97.40%；完整多尺度模型为 93.15%。各模型的训练时长及可训练参数范围不同。
+Models are selected by validation macro-F1. Evaluation includes accuracy, macro-F1, OVR AUC, confusion matrices, and image-level bootstrap intervals. ResNet-18 achieved the highest test accuracy in this experiment at 97.40%; the full multi-scale model achieved 93.15%. Training duration and trainable parameters differ across configurations.
 
-去重按完全相同的 RGB 像素判断。患者身份和近似重复未核验；历史图中的 “leakage-free” 对应此像素去重步骤。分析程序需要本地数据、模型权重和逐图预测文件。
+Deduplication checks for identical RGB pixels. Patient identity and near duplicates have not been verified; “leakage-free” in historical figures refers to this pixel-deduplication step. Analysis requires local data, model checkpoints, and per-image prediction files.
 
-## 3. 继续训练与最终融合头结果
+## 3. Continuation Training and Final Fusion Head Results
 
-从已训练的 seed-42 checkpoint 开始，重置优化器，使用低学习率继续训练六轮。采用原图像级划分：4,480 / 1,120 / 1,600 张。
+Starting from a trained seed-42 checkpoint, the optimizer is reset and training continues for six epochs at low learning rates. The original image-level split contains 4,480 / 1,120 / 1,600 images.
 
-主输出为最终融合头，按验证准确率选择 checkpoint，同分时比较验证交叉熵。最佳轮次为第 6 轮：验证准确率 99.1964%，测试准确率 95.1875%。同一 checkpoint 的三头均值测试准确率为 94.3125%。完整参数与复评入口见[实验说明](../experiments/continuation_20261207/README.md)。
+The final fusion head is the primary output. Checkpoint selection uses validation accuracy, with validation cross-entropy as the tie-breaker. The best epoch is 6, with 99.1964% validation accuracy and 95.1875% test accuracy. The mean logits of all three heads from the same checkpoint yield 94.3125% test accuracy. Full settings and re-evaluation commands are provided in the [experiment documentation](../experiments/continuation_20261207/README.md).
 
-该单次探索实验使用此前已查看的测试集。像素审计发现 60 张验证图像及 88 张测试图像与训练集重复，另有 29 张测试图像与验证集重复。患者标识缺失，评估单位为图像。两套数据划分的结果分别报告。
+This single exploratory experiment uses previously inspected test data. The pixel audit found 60 validation images and 88 test images matching training images, plus 29 test images matching validation images. Patient identifiers are unavailable, and evaluation is image-level. Results from the two split protocols are reported separately.
 
-## 4. 历史重复运行记录
+## 4. Historical Repeated-Run Records
 
-results/original_runs/incomplete_seed43.log 保存第 1–15/20 轮的训练进度，划分为 4,480 / 1,120 / 1,600，split seed=42。该日志止于训练阶段。
+results/original_runs/incomplete_seed43.log records epochs 1–15/20 with a 4,480 / 1,120 / 1,600 split and split seed=42. The log ends during training.
 
-## 5. 记录方式
+## 5. Record Keeping
 
-每次新实验使用独立目录，保存配置、数据清单、代码版本、训练历史和指标。provenance 清单记录历史文件归档时的哈希；继续训练实验另行绑定执行代码与 checkpoint 哈希。
+Each new experiment uses a separate directory for configurations, data manifests, code versions, training histories, and metrics. The provenance manifests record hashes of historical files at archival time; the continuation experiment separately binds the executed code and checkpoint hashes.

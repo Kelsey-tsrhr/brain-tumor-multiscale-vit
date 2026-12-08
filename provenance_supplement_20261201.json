@@ -6,8 +6,8 @@
       "path": "notebooks/mnist/mnist_vit_torchvision.ipynb",
       "source_label": "VIT/mnist_vit_torchvision.ipynb",
       "source_sha256": "57a8bb7845688a73375a110a5b5dc43b2ea1d58f345ef286b8f4f783c32fb32b",
-      "archived_sha256": "6574142b867ffd634340266574451f24c9801bc7e9c944827e9e4b570b0da49d",
-      "copy_mode": "notebook outputs, execution counts and metadata cleared; cell sources unchanged"
+      "archived_sha256": "43d35b728fd4232cb001f2ae35662866070ee5f0c004f1d4b70ed1365997154f",
+      "copy_mode": "notebook outputs, execution counts and metadata cleared; explanatory text, comments and docstrings translated into English; executable code unchanged"
     },
     {
       "path": "notebooks/mnist/mnist_vit_torchvision_simple.ipynb",
